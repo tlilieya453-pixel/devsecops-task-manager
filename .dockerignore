@@ -1,0 +1,12 @@
+target/
+.git/
+.gitignore
+.idea/
+*.iml
+.vscode/
+*.log
+dependency-check-report/
+zap-report*
+README.md
+k8s/
+Jenkinsfile
